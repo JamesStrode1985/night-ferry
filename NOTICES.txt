@@ -1,4 +1,4 @@
-Night Ferry  /  Prologue  /  0.47.0
+Night Ferry  /  Prologue  /  0.48.11
 Windows x64 playtest
 
 Game and media credits
@@ -14,9 +14,8 @@ https://creativecommons.org/publicdomain/zero/1.0/
 
 Planetary imagery
 
-Blue Marble, NASA Scientific Visualization Studio, Eric Sokolowsky.
-Blue Marble data courtesy of Reto Stöckli, NASA GSFC.
-https://svs.gsfc.nasa.gov/2915/
+Blue Marble Next Generation, July 2004, NASA Earth Observatory.
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/
 
 Projected Earth, Greg Shirah, NASA GSFC.
 https://svs.gsfc.nasa.gov/3615/
@@ -29,10 +28,40 @@ Lunar Reconnaissance Orbiter Camera and Lunar Orbiter Laser Altimeter teams,
 NASA GSFC and Arizona State University.
 https://svs.gsfc.nasa.gov/4720/
 
-Pluto in True Color, New Horizons, PIA19857.
+Mars, Viking Orbiter MDIM 2.1 colorized mosaic.
+NASA, USGS Astrogeology and NASA Ames.
+https://astrogeology.usgs.gov/search/map/mars_viking_colorized_global_mosaic_232m
+
+Jupiter, Cassini ISS, PIA07782. NASA / JPL / Space Science Institute.
+https://science.nasa.gov/photojournal/cassinis-best-maps-of-jupiter-cylindrical-map/
+
+Io, Callisto and Europa mosaics, Galileo SSI and Voyager.
+USGS Astrogeology and NASA / JPL.
+https://astrogeology.usgs.gov/search/map/io_galileo_ssi_global_color_merge_mosaic_1km
+https://astrogeology.usgs.gov/search/map/callisto_galileo_voyager_global_mosaic_1km
+https://astrogeology.usgs.gov/search/map/europa_voyager_galileo_ssi_global_mosaic_500m
+
+Pluto and Charon in natural color, New Horizons, 2018.
 NASA / Johns Hopkins University Applied Physics Laboratory /
-Southwest Research Institute.
-https://science.nasa.gov/resource/pluto-in-true-color/
+Southwest Research Institute / Alex Parker.
+https://science.nasa.gov/resource/true-colors-of-pluto/
+https://science.nasa.gov/resource/true-colors-of-charon/
+
+Neptune, Voyager 2, PIA01492. NASA / JPL-Caltech.
+https://science.nasa.gov/resource/neptune-full-disk-view/
+Triton, Voyager 2 mosaic, PIA00317. NASA / JPL / USGS.
+https://science.nasa.gov/resource/global-color-mosaic-of-triton/
+
+Uranus, Saturn, Titan and Ceres textures from NASA Visualization
+Technology Applications and Development (VTAD) models.
+https://science.nasa.gov/resource/uranus-3d-model/
+https://science.nasa.gov/resource/saturn-3d-model/
+https://science.nasa.gov/resource/titan-3d-model/
+https://science.nasa.gov/resource/ceres-3d-model/
+
+Miranda and Phobos, Voyager 2 and Viking mosaics. NASA / USGS.
+https://science.nasa.gov/3d-resources/uranus-miranda/
+https://science.nasa.gov/3d-resources/mars-phobos/
 
 All events and locations depicted are fictionalized. No endorsement by the
 organizations credited above is implied.
