@@ -1,0 +1,11 @@
+*.exe
+*.zip
+*.pck
+*.log
+*.pfx
+*.p12
+*.key
+*.pem
+.env*
+.DS_Store
+Thumbs.db
