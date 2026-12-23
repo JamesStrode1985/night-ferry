@@ -29,10 +29,11 @@ if (typeof gallery.showModal === 'function') {
     if (event.target === gallery) gallery.close();
   });
 }
-const verify = document.getElementById('verify');
-document.querySelector('a[href="#verify"]').addEventListener('click', () => { verify.open = true; });
-function openHash() {
-  if (location.hash === '#verify') verify.open = true;
+function openSection(hash) {
+  if (hash === '#verify' || hash === '#update') document.getElementById(hash.slice(1)).open = true;
 }
-window.addEventListener('hashchange', openHash);
-openHash();
+document.querySelectorAll('a[href="#verify"], a[href="#update"]').forEach(link => {
+  link.addEventListener('click', () => openSection(link.hash));
+});
+window.addEventListener('hashchange', () => openSection(location.hash));
+openSection(location.hash);

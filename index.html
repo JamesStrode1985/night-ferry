@@ -47,12 +47,12 @@
             </svg>
           </h1>
           <p class="intro">A routine patrol turns into first contact. Fight your way from Earth to Neptune in three connected space combat missions.</p>
-          <a class="download" href="https://github.com/JamesStrode1985/night-ferry/releases/download/v0.49.0/NightFerry.exe" aria-describedby="file">
+          <a class="download" href="https://github.com/JamesStrode1985/night-ferry/releases/download/v0.49.1/NightFerry.exe" aria-describedby="file">
             <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>
             Download for Windows
           </a>
-          <p class="meta" id="file">x64 <b>·</b> 249.4 MiB <b>·</b> v0.49.0</p>
-          <p class="verify">Unsigned playtest &nbsp; <a href="#verify">Check the file</a></p>
+          <p class="meta" id="file">x64 <b>·</b> 249.4 MiB <b>·</b> v0.49.1</p>
+          <p class="verify">Unsigned playtest &nbsp; <a href="#verify">Check the file</a> &nbsp; <a href="#update">How to update</a></p>
         </div>
         <div class="callout" aria-hidden="true"><i></i> Kestrel Two <em>/</em> Earth orbit</div>
       </div>
@@ -61,7 +61,7 @@
       <div class="section-head"><h2 id="campaign">The missions</h2><span></span><small>01 — 03</small></div>
       <div class="grid">
         <article>
-          <a class="shot" href="images/patrol.png"><img src="images/patrol.png" width="1280" height="720" loading="lazy" alt="A Gyre drone jams the Kestrel’s missile lock above Earth."><span aria-hidden="true">⛶</span></a>
+          <a class="shot" href="images/patrol.png"><img src="images/patrol.png" width="1280" height="720" loading="lazy" alt="The Kestrel’s green gunsight tracks Alecto’s exposed reactor above Earth."><span aria-hidden="true">⛶</span></a>
           <p class="tag">01 <em>/</em> Earth</p>
           <h3>Routine Patrol</h3>
           <p>Start your Kestrel, fly the training course and answer a distress call from a freighter under attack.</p>
@@ -87,23 +87,28 @@
         <p>Download <strong>NightFerry.exe</strong> on a 64-bit Windows PC. The file contains the entire prologue. You can play offline without installing Godot or signing in.</p>
         <p>After checking the file, launch it, select <strong>New Game</strong> and choose an empty slot. In the cockpit, click each highlighted switch or press <kbd>Enter</kbd>. Use <kbd>Esc</kbd> for pause and controls.</p>
       </details>
+      <details id="update">
+        <summary>How do I update an older copy?</summary>
+        <p>Updates are manual. Close Night Ferry, download and verify the new <strong>NightFerry.exe</strong>, then replace the old file. If you keep both files, launch the new one. Check that any desktop shortcut points to it.</p>
+        <p>On the same Windows account, choose <strong>Continue</strong> or <strong>Load Game</strong>. Saves and settings stay in <code>%APPDATA%\Godot\app_userdata\Night Ferry</code>. Both versions share this folder. Back it up before switching back to an older build.</p>
+      </details>
       <details>
-        <summary>What’s new in 0.49.0?</summary>
-        <p>The Martian and Jovian fleets have new ships and formations. Above Earth, the Jovian carrier now sends out tougher drones with rechargeable shields. If a Gyre jams your missile lock, use <kbd>Q</kbd> to release decoys or switch to guns.</p>
-        <p>Open <strong>Extras → Fleets</strong> to compare ships from Earth, Mars and Jupiter. <strong>Voice acting</strong> lets you listen to 38 roles with captions. The recordings include story spoilers.</p>
-        <p><strong>Extras → Cinematics</strong> shows only scenes you’ve seen. Older saves have no viewing history, so your library fills as you play this version. Replays leave your campaign saves untouched.</p>
+        <summary>What’s new in 0.49.1?</summary>
+        <p>Practice four-way strafing before the first ring. A green sight means your weapon is in range. Wait for the gold ring before firing a missile. If you’ve already passed training, try <strong>New Game</strong> in an empty slot.</p>
+        <p>More fighters launch from Haven to protect K-17. At Pluto, the console highlights the steps for sending the packet and shutting down the Gate. Story calls progress automatically.</p>
       </details>
       <details id="verify">
         <summary>How do I check the download?</summary>
         <p>This playtest is unsigned. Windows may show an unknown publisher warning. To check that the download matches this release, open PowerShell in the download folder and run</p>
         <pre><code>Get-FileHash .\NightFerry.exe -Algorithm SHA256</code></pre>
         <p>Compare the result with the SHA-256 value below, ignoring capitalization. If it differs, do not open the file.</p>
-        <pre><code>a79ab1bf7ec721dca7f97e1831f332fc25463098dfd3a59a9a73676e22231b60</code></pre>
-        <p><a href="https://github.com/JamesStrode1985/night-ferry/releases/download/v0.49.0/SHA256SUMS.txt">Checksum file</a> &nbsp; · &nbsp; <a href="https://github.com/JamesStrode1985/night-ferry/releases/tag/v0.49.0">GitHub release</a></p>
+        <pre><code>ebe0db7bc67a68e22d76a6c344fe9b4759acf0da9bd7fcc2a9dfcfbc9e12d875</code></pre>
+        <p><a href="https://github.com/JamesStrode1985/night-ferry/releases/download/v0.49.1/SHA256SUMS.txt">Checksum file</a> &nbsp; · &nbsp; <a href="https://github.com/JamesStrode1985/night-ferry/releases/tag/v0.49.1">GitHub release</a></p>
       </details>
       <details>
         <summary>What are the flight controls?</summary>
         <p>Move the mouse to steer. Stop moving it to hold your heading. Use <kbd>W</kbd> and <kbd>S</kbd> for throttle, <kbd>Tab</kbd> to cycle targets, right-click to change weapons and left-click to fire.</p>
+        <p>Strafe left and right with <kbd>Q</kbd> and <kbd>E</kbd>. Use <kbd>Space</kbd> to rise and <kbd>Ctrl</kbd> to descend. On a controller, hold <kbd>R3</kbd> and move the left stick. Press <kbd>C</kbd> for countermeasures, <kbd>Z</kbd> for the cockpit panel and hold <kbd>B</kbd> to drift. Adjust fighter sensitivity under <strong>Settings → Controls</strong>.</p>
         <p>At Pluto, follow the highlighted orders on the console. At Neptune, select a contact and use <kbd>F1</kbd> for the railgun, <kbd>F2</kbd> for torpedoes or <kbd>F7</kbd> for the heavy turrets.</p>
       </details>
     </section>
